@@ -9,7 +9,7 @@
     "build-banks": "bash scripts/build-banks.sh"
   },
   "devDependencies": {
-    "adm-zip": "^0.5.17",
+    "adm-zip": "^0.6.1",
     "playwright": "^1.49.0"
   }
 }
