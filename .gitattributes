@@ -1,0 +1,5 @@
+# Exclude third-party tetohira engine code from GitHub language statistics.
+original/** linguist-vendored
+web/vellum/js/app.js linguist-vendored
+web/vellum/js/lib.js linguist-vendored
+web/shared/** linguist-vendored
